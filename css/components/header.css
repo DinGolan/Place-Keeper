@@ -1,0 +1,19 @@
+/****************/
+/* Place Keeper */
+/****************/
+
+header {
+    background-color: var(--header-bg);
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: var(--spacing-unit) 0;
+}
+
+header h1 {
+    color: var(--color-text);
+    font-size: var(--font-size-h1);
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+    text-transform: capitalize;
+}

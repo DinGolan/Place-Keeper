@@ -1,0 +1,105 @@
+<!------------------>
+<!-- Place Keeper -->
+<!------------------>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Keeper - User Settings</title>
+    <link rel="stylesheet" href="../css/styles/styles.css">
+</head>
+
+<body onload="onInit()">
+
+    <!-- Header -->
+    <header>
+        <h1>Place Keeper - User Settings</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="places.html">Places</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <section class="save-message hidden">
+            <p>✅ User Settings Saved Successfully ... ✅</p>
+        </section>
+
+        <section>
+            <form class="user-settings-form" onsubmit="onSaveUserSettings(event)">
+
+                <!-- Email -->
+                <div class="form-group form-group-email">
+                    <label class="label-email">E-Mail</label>
+                    <input type="email" class="input-email" placeholder="Email Address" required>
+                </div>
+
+                <!-- Age -->
+                <div class="form-group form-group-age">
+                    <label class="label-age">Age : <span class="span-age-value">18</span></label>
+                    <input type="range" class="input-age" min="18" max="120" value="18" oninput="onAgeInput(this.value)">
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group form-group-gender">
+                    <label>Gender</label>
+                    <input list="gender-options" class="input-gender" placeholder="Select Gender" />
+                    <datalist id="gender-options">
+                        <option value="Male"></option>
+                        <option value="Female"></option>
+                        <option value="Other"></option>
+                    </datalist>
+                </div>
+
+                <!-- Background Color -->
+                <div class="form-group form-group-background-color">
+                    <label class="label-bg-color">Set Background Color</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="input-bg-color">
+                        <button type="button" class="btn-reset-color" onclick="onResetBgColor()">Reset</button>
+                    </div>
+                </div>
+
+                <!-- Text Color -->
+                <div class="form-group form-group-text-color">
+                    <label class="label_txt-color">Set Text Color</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="input-txt-color">
+                        <button type="button" class="btn-reset-color" onclick="onResetTxtColor()">Reset</button>
+                    </div>
+                </div>
+                
+                <!-- Birth Date -->
+                <div class="form-group form-group-birth-date">
+                    <label class="label-birth-date">Birth Date</label>
+                    <input type="date" class="input-birth-date">
+                </div>
+
+                <!-- Birth Time -->
+                <div class="form-group">
+                    <label class="label-birth-time">Birth Time</label>
+                    <input type="time" class="input-birth-time">
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn-primary">Save</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 Place Keeper</small>
+    </footer>
+
+    <!-- Script -->
+    <script src="../js/services/util.service.js"></script>
+    <script src="../js/services/user.service.js"></script>
+    <script src="../js/controllers/user-settings.controller.js"></script>
+</body>
+
+</html>

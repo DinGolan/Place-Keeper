@@ -1,0 +1,142 @@
+/****************/
+/* Place Keeper */
+/****************/
+
+.btn-my-location {
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-link);
+    color: #fff;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 1rem;
+    font-weight: bold;
+    gap: 0.4rem;
+    padding: 1rem 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-my-location:hover {
+    background-color: var(--color-link-hover);
+}
+
+.map {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    height: 400px;
+    margin: 2rem 0;
+    width: 100%;
+}
+
+.places-list {
+    display: block;
+    margin-top: 1rem;
+    padding: 0 0 0 3px;
+    width: 100%;
+}
+
+.places-table {
+    border-radius: 8px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-family: var(--font-family-main);
+    margin-top: 1rem;
+    overflow: hidden;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.places-table th {
+    background-color: var(--color-link);
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.places-table th:nth-child(1) {
+    text-align: left;
+}
+
+.places-table th:nth-child(2),
+.places-table th:nth-child(3) {
+    text-align: center;
+}
+
+.places-table td {
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+    padding: 0.75rem;
+    vertical-align: middle;
+}
+
+.places-table td:nth-child(1) {
+    text-align: left;
+}
+
+.places-table td:nth-child(2),
+.places-table td:nth-child(3) {
+    text-align: center;
+}
+
+.places-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.places-table tbody tr:hover {
+    background-color: #f1f5ff;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.places-table button {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 0.4rem 0.7rem;
+}
+
+.places-table button:first-of-type {
+    background-color: #ff4d4f;
+    color: white;
+}
+
+.places-table button:first-of-type:hover {
+    background-color: #d9363e;
+}
+
+.places-table button:last-of-type {
+    background-color: var(--color-link);
+    color: white;
+}
+
+.places-table button:last-of-type:hover {
+    background-color: var(--color-link-hover);
+}
+
+.places-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.btn-download-csv {
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-link);
+    color: #fff;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.95rem;
+    font-weight: bold;
+    padding: 1.2rem 1.2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download-csv:hover {
+    background-color: var(--color-link-hover);
+}

@@ -1,0 +1,12 @@
+/****************/
+/* Place Keeper */
+/****************/
+
+p {
+    color: var(--color-text);
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: var(--font-family-main);
+    line-height: 1.8;
+    letter-spacing: 0.7px;
+}

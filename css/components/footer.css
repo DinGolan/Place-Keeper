@@ -1,0 +1,17 @@
+/****************/
+/* Place Keeper */
+/****************/
+
+footer {
+    bottom: 0;
+    border-top: 1px solid #ddd;
+    background-color: var(--footer-bg);
+    color: #666;
+    font-size: 0.85rem;
+    left: 0;
+    margin-top: 2rem;
+    padding: 1rem 0;
+    position: fixed;
+    text-align: center;
+    width: 100%;
+}

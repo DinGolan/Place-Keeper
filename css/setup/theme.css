@@ -1,0 +1,18 @@
+/****************/
+/* Place Keeper */
+/****************/
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-base);
+}
+
+a {
+    color: var(--color-link);
+}
+
+a:hover {
+    color: var(--color-link-hover);
+}

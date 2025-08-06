@@ -1,0 +1,72 @@
+<!------------------>
+<!-- Place Keeper -->
+<!------------------>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Keeper - My Places</title>
+    <link rel="stylesheet" href="../css/styles/styles.css">
+</head>
+
+<body onload="onInit()">
+    <!-- Header -->
+    <header>
+        <h1>Place Keeper - My Places</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="user-settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <section class="places-container">
+            <button class="btn-my-location" onclick="onGetUserLocation()">📍 My Location 📍</button>
+            
+            <div class="map-and-places">
+                <div class="map"></div>
+                <ul class="places-list"></ul>
+            </div>
+
+            <div class="places-actions">
+                <button class="btn-download-csv" onclick="onDownloadCSV()">📥 Download CSV 📥</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal hidden">
+        <div class="modal-content">
+            <h3>Enter Place Name</h3>
+            <input type="text" class="place-name-input" placeholder="Place Name" />
+            <div class="modal-buttons">
+                <button class="btn-save-place" onclick="onSavePlaceFromModal()">Save</button>
+                <button class="btn-cancel-place" onclick="onCancelPlaceModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 Place Keeper</small>
+    </footer>
+
+    <!-- Script -->
+    <script src="../js/services/util.service.js"></script>
+    <script src="../js/services/user.service.js"></script>
+    <script src="../js/services/place.service.js"></script>
+    <script src="../js/controllers/places.controller.js"></script>
+
+    <!-- [GitHub] Google Maps API -->
+    <!-- 
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=<GOOGLE API KEY - Place Holder>&callback=onInitMap&loading=async">
+    </script>  
+    -->
+</body>
+
+</html>
