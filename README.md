@@ -1,11 +1,11 @@
-# 📍 Place Keeper
+# 📍 Place Keeper 📍
 
 **Place Keeper** is a lightweight web app to manage your favorite locations.  
 Save places on an interactive Google Map, name them, navigate back, delete them, and export your list as CSV - all stored locally in your browser.
 
 ---
 
-## ✨ Features
+## ✨ Features ✨
 - **Interactive Google Map** : click to add new locations.
 - **Custom naming**          : assign names via a popup modal.
 - **Navigation**             : jump to any saved place with "Go".
@@ -16,7 +16,7 @@ Save places on an interactive Google Map, name them, navigate back, delete them,
 
 ---
 
-## 📂 Structure
+## 📂 Structure 📂
 - index.html         : Home page.
 - places.html        : Places management.
 - user-settings.html : User settings.
@@ -26,7 +26,7 @@ Save places on an interactive Google Map, name them, navigate back, delete them,
 
 ---
 
-## 🚀 Setup
+## 🚀 Setup 🚀
 **1. Clone the repo :**
 ```bash
 git clone https://github.com/<your-username>/place-keeper.git
@@ -44,7 +44,7 @@ cd place-keeper
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Tech Stack 🛠
 - HTML5.
 - CSS3 (modern styling with CSS variables).
 - Vanilla JavaScript.
