@@ -20,7 +20,7 @@ Save places on an interactive Google Map, name them, navigate back, delete them,
 - index.html         : Home page.
 - places.html        : Places management.
 - user-settings.html : User settings.
-- css/               : Styling (modular CSS: layout, components, theme, vars).
+- css/               : Styling (modular CSS - layout, components, theme, vars).
 - js/controllers/    : Page logic controllers.
 - js/services/       : Data & utility services.
 
